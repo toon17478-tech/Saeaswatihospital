@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SARASWATI HOSPITAL | Caring for Life, Committed to Excellence.</title>
+<meta name="description" content="SARASWATI HOSPITAL in Gurugram delivers trusted 24×7 emergency care, advanced diagnostics, experienced doctors, and premium patient-first healthcare.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+:root{--primary:#0B5ED7;--accent:#00B8A9;--bg:#F8FAFC;--text:#0f172a;--muted:#64748b;--card:#ffffff;--ring:rgba(11,94,215,.18);--shadow:0 22px 70px rgba(15,23,42,.08)}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:linear-gradient(180deg,#ffffff 0%,#f8fafc 22%,#f8fafc 100%);color:var(--text)}
+h1,h2,h3,h4,.font-display{font-family:Poppins,Inter,sans-serif}
+.glass{background:rgba(255,255,255,.78);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.55);box-shadow:var(--shadow)}
+.soft-card{background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(255,255,255,.86));border:1px solid rgba(148,163,184,.15);box-shadow:0 18px 45px rgba(2,6,23,.06)}
+.btn{transition:all .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 35px rgba(11,94,215,.18)}
+.pulse{animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(0,184,169,.45)}70%{box-shadow:0 0 0 18px rgba(0,184,169,0)}100%{box-shadow:0 0 0 0 rgba(0,184,169,0)}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+.hover-lift{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.hover-lift:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(2,6,23,.10);border-color:rgba(11,94,215,.22)}
+input,select,textarea{outline:none}
+input:focus,select:focus,textarea:focus{box-shadow:0 0 0 4px var(--ring);border-color:var(--primary)}
+.scrollbar-hide::-webkit-scrollbar{display:none}
+.scrollbar-hide{scrollbar-width:none}
+.hero-grid{background:
+radial-gradient(circle at 20% 20%, rgba(0,184,169,.20), transparent 30%),
+radial-gradient(circle at 80% 20%, rgba(11,94,215,.20), transparent 28%),
+linear-gradient(180deg, rgba(248,250,252,.3), rgba(248,250,252,.95))}
+.floaty{animation:floaty 6s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+</style>
+</head>
+<body class="bg-slate-50 text-slate-900 selection:bg-teal-200 selection:text-slate-900">
+<div id="loader" class="fixed inset-0 z-[100] flex items-center justify-center bg-white">
+  <div class="text-center">
+    <div class="mx-auto mb-4 h-16 w-16 rounded-full border-4 border-slate-200 border-t-blue-600 animate-spin"></div>
+    <div class="text-lg font-semibold tracking-wide text-slate-700">Loading SARASWATI HOSPITAL</div>
+  </div>
+</div>
+
+<header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur-xl">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+    <a href="#home" class="flex items-center gap-3">
+      <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-teal-500 text-white shadow-lg shadow-blue-500/20">
+        <i data-lucide="cross" class="h-6 w-6"></i>
+      </div>
+      <div>
+        <div class="font-display text-lg font-bold tracking-tight text-slate-900">SARASWATI HOSPITAL</div>
+        <div class="text-xs font-medium text-slate-500">Caring for Life, Committed to Excellence.</div>
+      </div>
+    </a>
+    <div class="hidden items-center gap-3 lg:flex">
+      <div class="relative w-72">
+        <i data-lucide="search" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4-translate-y-1/2 text-slate-400"></i>
+        <input id="siteSearch" type="search" placeholder="Search doctors, departments, services..." class="w-full rounded-2xl border border-slate-200 bg-white py-3 pl-10 pr-4 text-sm text-slate-700 transition">
+      </div>
+      <nav class="flex items-center gap-5 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-blue-700">About</a>
+        <a href="#departments" class="hover:text-blue-700">Departments</a>
+        <a href="#doctors" class="hover:text-blue-700">Doctors</a>
+        <a href="#contact" class="hover:text-blue-700">Contact</a>
+      </nav>
+      <button id="darkToggle" class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 btn"><i data-lucide="moon-star" class="h-4 w-4"></i><span>Dark</span></button>
+      <a href="#appointment" class="rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white btn">Book Appointment</a>
+    </div>
+    <button id="menuBtn" class="lg:hidden rounded-xl border border-slate-200 p-2"><i data-lucide="menu" class="h-6 w-6"></i></button>
+  </div>
+  <div id="mobileNav" class="hidden border-t border-slate-200 bg-white lg:hidden">
+    <div class="mx-auto max-w-7xl px-4 py-4 sm:px-6">
+      <div class="mb-3 relative">
+        <i data-lucide="search" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4-translate-y-1/2 text-slate-400"></i>
+        <input id="siteSearchMobile" type="search" placeholder="Search doctors, departments, services..." class="w-full rounded-2xl border border-slate-200 py-3 pl-10 pr-4 text-sm">
+      </div>
+      <div class="grid grid-cols-2 gap-3 text-sm font-medium text-slate-600">
+        <a href="#about" class="rounded-xl bg-slate-50 px-4 py-3">About</a>
+        <a href="#departments" class="rounded-xl bg-slate-50 px-4 py-3">Departments</a>
+        <a href="#doctors" class="rounded-xl bg-slate-50 px-4 py-3">Doctors</a>
+        <a href="#contact" class="rounded-xl bg-slate-50 px-4 py-3">Contact</a>
+        <button id="darkToggleMobile" class="rounded-xl bg-slate-50 px-4 py-3 text-left">Toggle Dark Mode</button>
+        <a href="#appointment" class="rounded-xl bg-blue-600 px-4 py-3 text-white">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero-grid relative overflow-hidden">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-2 lg:px-8 lg:py-20">
+      <div class="reveal flex flex-col justify-center">
+        <div class="mb-4 inline-flex w-fit items-center gap-2 rounded-full border border-teal-200 bg-white/80 px-4 py-2 text-sm font-semibold text-teal-700 shadow-sm">
+          <span class="h-2.5 w-2.5 rounded-full bg-teal-500 pulse"></span>24×7 Emergency Care • Trusted Specialist Support
+        </div>
+        <h1 class="font-display text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">Trusted Healthcare for Every Family</h1>
+        <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600">24×7 Emergency Care with experienced doctors, advanced medical facilities and compassionate healthcare.</p>
+        <p class="mt-4 max-w-2xl text-base leading-7 text-slate-500">SARASWATI HOSPITAL blends modern clinical expertise with a warm, patient-first experience designed to feel reassuring from the first call to complete recovery.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#appointment" class="btn rounded-full bg-blue-600 px-6 py-3.5 text-sm font-semibold text-white">Book Appointment</a>
+          <a href="tel:09818182464" class="btn rounded-full border border-slate-200 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800">Call Hospital</a>
+          <a href="https://wa.me/919818182464" target="_blank" rel="noopener" class="btn rounded-full border border-teal-200 bg-teal-50 px-6 py-3.5 text-sm font-semibold text-teal-700">WhatsApp</a>
+          <a href="tel:108" class="btn rounded-full bg-rose-600 px-6 py-3.5 text-sm font-semibold text-white">Emergency</a>
+        </div>
+        <div class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <div class="glass rounded-3xl p-4"><div class="text-2xl font-extrabold text-blue-700"><span class="counter" data-target="24">0</span>×7</div><div class="text-sm text-slate-600">Emergency</div></div>
+          <div class="glass rounded-3xl p-4"><div class="text-2xl font-extrabold text-blue-700"><span class="counter" data-target="158">0</span>+</div><div class="text-sm text-slate-600">Google Reviews</div></div>
+          <div class="glass rounded-3xl p-4"><div class="text-2xl font-extrabold text-blue-700"><span class="counter" data-target="45">0</span>★</div><div class="text-sm text-slate-600">Rating</div></div>
+          <div class="glass rounded-3xl p-4"><div class="text-2xl font-extrabold text-blue-700"><span class="counter" data-target="35">0</span>+</div><div class="text-sm text-slate-600">Doctors</div></div>
+        </div>
+      </div>
+      <div class="reveal relative">
+        <div class="absolute-left-4 top-10 hidden h-24 w-24 rounded-full bg-teal-400/20 blur-2xl lg:block"></div>
+        <div class="absolute right-4 top-20 hidden h-32 w-32 rounded-full bg-blue-500/20 blur-3xl lg:block"></div>
+        <div class="relative overflow-hidden rounded-[2rem] border border-white/70 bg-white shadow-[0_30px_80px_rgba(2,6,23,.12)]">
+          <img data-ai="generate" data-slot="hero" data-prompt="Premium modern Indian private hospital interior with a confident doctor and family in a bright luxurious lobby, soft natural light, blue and teal medical aesthetic, realistic photography" data-ar="3:2" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/hero-9670b31ccb0e4f0fbc9e7d9ec44cd88f.png" alt="SARASWATI HOSPITAL premium healthcare hero" class="h-full w-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-slate-950/5 to-transparent"></div>
+          <div class="absolute bottom-5 left-5 right-5 grid gap-3 sm:grid-cols-3">
+            <div class="glass rounded-2xl px-4 py-3 text-sm text-slate-700"><div class="font-semibold text-slate-900">Advanced Diagnostics</div>Fast reports and precision care</div>
+            <div class="glass rounded-2xl px-4 py-3 text-sm text-slate-700"><div class="font-semibold text-slate-900">Critical Care Support</div>Dedicated ICU and emergency teams</div>
+            <div class="glass rounded-2xl px-4 py-3 text-sm text-slate-700"><div class="font-semibold text-slate-900">Family-Friendly Care</div>Comfort, privacy, and trust</div>
+          </div>
+        </div>
+        <div class="floaty absolute-bottom-6 left-0 hidden w-56 rounded-3xl bg-white p-4 shadow-xl lg:block">
+          <div class="flex items-center gap-3">
+            <div class="rounded-2xl bg-teal-50 p-3 text-teal-600"><i data-lucide="shield-check" class="h-6 w-6"></i></div>
+            <div><div class="font-semibold">Verified Clinical Standards</div><div class="text-sm text-slate-500">Safety-first, patient-centered systems</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal grid gap-8 lg:grid-cols-[1.1fr_.9fr]">
+      <div class="soft-card rounded-[2rem] p-8 lg:p-10">
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-teal-600">About Hospital</p>
+        <h2 class="mt-3 font-display text-3xl font-bold text-slate-900">Premium healthcare built on empathy, expertise, and dependable outcomes.</h2>
+        <p class="mt-5 leading-8 text-slate-600">SARASWATI HOSPITAL is designed for families who value clarity, advanced clinical support, and a calm, respectful care experience. Our departments work together to deliver timely diagnosis, comprehensive treatment, and compassionate follow-up at every step.</p>
+        <div class="mt-8 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-3xl bg-slate-50 p-5"><div class="mb-3 inline-flex rounded-2xl bg-blue-100 p-3 text-blue-700"><i data-lucide="target"></i></div><h3 class="font-semibold">Mission</h3><p class="mt-2 text-sm leading-6 text-slate-600">To provide accessible, ethical, and high-quality care with dignity and warmth.</p></div>
+          <div class="rounded-3xl bg-slate-50 p-5"><div class="mb-3 inline-flex rounded-2xl bg-teal-100 p-3 text-teal-700"><i data-lucide="eye"></i></div><h3 class="font-semibold">Vision</h3><p class="mt-2 text-sm leading-6 text-slate-600">To be a leading trusted hospital in North India, known for excellence and patient trust.</p></div>
+          <div class="rounded-3xl bg-slate-50 p-5"><div class="mb-3 inline-flex rounded-2xl bg-slate-900 p-3 text-white"><i data-lucide="heart-handshake"></i></div><h3 class="font-semibold">Core Values</h3><p class="mt-2 text-sm leading-6 text-slate-600">Integrity, compassion, clinical excellence, safety, and accountability.</p></div>
+        </div>
+      </div>
+      <div class="soft-card rounded-[2rem] p-8 lg:p-10">
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-blue-600">Journey</p>
+        <h3 class="mt-3 font-display text-2xl font-bold">Timeline of care excellence</h3>
+        <div class="mt-8 space-y-6">
+          <div class="relative pl-8"><span class="absolute left-0 top-1 h-4 w-4 rounded-full bg-blue-600"></span><div class="font-semibold">Foundation of patient-first service</div><p class="text-sm text-slate-600">A hospital model focused on trust, transparency, and round-the-clock readiness.</p></div>
+          <div class="relative pl-8"><span class="absolute left-0 top-1 h-4 w-4 rounded-full bg-teal-500"></span><div class="font-semibold">Expansion of specialist departments</div><p class="text-sm text-slate-600">Strengthening general medicine, surgery, orthopedics, women’s care, pediatrics, and diagnostics.</p></div>
+          <div class="relative pl-8"><span class="absolute left-0 top-1 h-4 w-4 rounded-full bg-slate-900"></span><div class="font-semibold">Advanced critical care and digital systems</div><p class="text-sm text-slate-600">Better monitoring, faster workflows, and modern care pathways for safer treatment.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
+    <div class="reveal grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="soft-card hover-lift rounded-3xl p-6"><div class="mb-4 inline-flex rounded-2xl bg-blue-100 p-3 text-blue-700"><i data-lucide="stethoscope"></i></div><h3 class="font-semibold">Experienced Doctors</h3><p class="mt-2 text-sm text-slate-600">Seasoned specialists who guide treatment with confidence and care.</p></div>
+      <div class="soft-card hover-lift rounded-3xl p-6"><div class="mb-4 inline-flex rounded-2xl bg-teal-100 p-3 text-teal-700"><i data-lucide="clock-3"></i></div><h3 class="font-semibold">24 Hour Emergency</h3><p class="mt-2 text-sm text-slate-600">Continuous emergency response for urgent medical needs.</p></div>
+      <div class="soft-card hover-lift rounded-3xl p-6"><div class="mb-4 inline-flex rounded-2xl bg-slate-100 p-3 text-slate-700"><i data-lucide="scan-heart"></i></div><h3 class="font-semibold">Advanced Equipment</h3><p class="mt-2 text-sm text-slate-600">Modern systems for precision diagnosis and treatment.</p></div>
+      <div class="soft-card hover-lift rounded-3xl p-6"><div class="mb-4 inline-flex rounded-2xl bg-rose-100 p-3 text-rose-700"><i data-lucide="hand-heart"></i></div><h3 class="font-semibold">Patient First Approach</h3><p class="mt-2 text-sm text-slate-600">Every interaction centers on comfort, safety, and dignity.</p></div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal mb-8 flex items-end justify-between gap-4">
+      <div><p class="text-sm font-semibold uppercase tracking-[.24em] text-teal-600">Departments</p><h2 class="mt-2 font-display text-3xl font-bold">Comprehensive specialty care under one roof</h2></div>
+      <div class="hidden rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-500 shadow-sm sm:block">12 departments</div>
+    </div>
+    <div id="departmentGrid" class="reveal grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">General Medicine</h3><p class="mt-2 text-sm text-slate-600">Primary care and medical management.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">General Surgery</h3><p class="mt-2 text-sm text-slate-600">Safe surgical treatment and recovery.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">Orthopedics</h3><p class="mt-2 text-sm text-slate-600">Bone, joint, and injury care.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">Gynecology</h3><p class="mt-2 text-sm text-slate-600">Women’s health and maternity support.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">Pediatrics</h3><p class="mt-2 text-sm text-slate-600">Child health from newborn to adolescence.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">ENT</h3><p class="mt-2 text-sm text-slate-600">Ear, nose, and throat care.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">Physiotherapy</h3><p class="mt-2 text-sm text-slate-600">Rehabilitation and mobility restoration.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">Emergency</h3><p class="mt-2 text-sm text-slate-600">Immediate treatment for critical conditions.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">Diagnostics</h3><p class="mt-2 text-sm text-slate-600">Fast imaging and lab support.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">Health Checkups</h3><p class="mt-2 text-sm text-slate-600">Preventive screening packages.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">ICU</h3><p class="mt-2 text-sm text-slate-600">Intensive care monitoring and support.</p></div>
+      <div class="dept-card soft-card rounded-3xl p-5"><h3 class="font-semibold">Laboratory</h3><p class="mt-2 text-sm text-slate-600">Reliable testing with quick reporting.</p></div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal mb-8 flex items-end justify-between gap-4">
+      <div><p class="text-sm font-semibold uppercase tracking-[.24em] text-blue-600">Facilities</p><h2 class="mt-2 font-display text-3xl font-bold">Patient conveniences and clinical infrastructure</h2></div>
+    </div>
+    <div class="reveal grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="ambulance" class="mx-auto mb-3 h-8 w-8 text-rose-600"></i><div class="font-semibold">Emergency</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="flask-conical" class="mx-auto mb-3 h-8 w-8 text-blue-600"></i><div class="font-semibold">Operation Theatre</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="monitor-heart" class="mx-auto mb-3 h-8 w-8 text-teal-600"></i><div class="font-semibold">ICU</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="pill" class="mx-auto mb-3 h-8 w-8 text-indigo-600"></i><div class="font-semibold">Pharmacy</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="test-tubes" class="mx-auto mb-3 h-8 w-8 text-slate-700"></i><div class="font-semibold">Laboratory</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="truck" class="mx-auto mb-3 h-8 w-8 text-red-600"></i><div class="font-semibold">Ambulance</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="scan-search" class="mx-auto mb-3 h-8 w-8 text-blue-600"></i><div class="font-semibold">Digital X-Ray</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="scan-line" class="mx-auto mb-3 h-8 w-8 text-teal-600"></i><div class="font-semibold">Ultrasound</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="bed-double" class="mx-auto mb-3 h-8 w-8 text-slate-700"></i><div class="font-semibold">Patient Rooms</div></div>
+      <div class="soft-card rounded-3xl p-5 text-center"><i data-lucide="sofa" class="mx-auto mb-3 h-8 w-8 text-amber-600"></i><div class="font-semibold">Waiting Lounge</div></div>
+    </div>
+  </section>
+
+  <section id="doctors" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-teal-600">Our Doctors</p>
+        <h2 class="mt-2 font-display text-3xl font-bold">Meet experienced specialists dedicated to exceptional outcomes</h2>
+      </div>
+      <div class="grid gap-3 sm:grid-cols-2">
+        <input id="doctorSearch" type="search" placeholder="Search doctor, specialization, qualification..." class="w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm">
+        <select id="doctorFilter" class="rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm">
+          <option value="all">All Specializations</option>
+          <option value="medicine">Medicine</option>
+          <option value="surgery">Surgery</option>
+          <option value="orthopedics">Orthopedics</option>
+          <option value="gynecology">Gynecology</option>
+          <option value="pediatrics">Pediatrics</option>
+          <option value="ent">ENT</option>
+          <option value="emergency">Emergency</option>
+        </select>
+      </div>
+    </div>
+    <div id="doctorGrid" class="reveal grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+      <article class="doctor-card soft-card rounded-[1.75rem] p-5" data-specialty="medicine"><img data-ai="generate" data-slot="doc-1" data-prompt="Professional Indian senior female doctor portrait in a premium hospital environment, white coat, calm confident expression, realistic photography, no text" data-ar="1:1" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/doc-1-642e93cf732c439cb99cc6bb45172b33.png" alt="Dr. Ananya Mehta" class="h-56 w-full rounded-3xl object-cover"><h3 class="mt-4 text-xl font-bold">Dr. Ananya Mehta</h3><p class="text-sm font-semibold text-blue-700">MBBS, MD - Internal Medicine</p><p class="mt-2 text-sm text-slate-600">Experience: 15+ years</p><p class="text-sm text-slate-600">Specialization: General Medicine, fever, diabetes, hypertension</p><button class="mt-4 w-full rounded-full bg-blue-600 px-4 py-3 text-sm font-semibold text-white btn book-btn" data-doctor="Dr. Ananya Mehta">Book Appointment</button></article>
+      <article class="doctor-card soft-card rounded-[1.75rem] p-5" data-specialty="surgery"><img data-ai="generate" data-slot="doc-2" data-prompt="Professional Indian male surgeon portrait in a premium hospital environment, surgical blue accents, realistic photography, no text" data-ar="1:1" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/doc-2-c8460298fe754a3abb47e72a5db93fa4.png" alt="Dr. Vivek Sharma" class="h-56 w-full rounded-3xl object-cover"><h3 class="mt-4 text-xl font-bold">Dr. Vivek Sharma</h3><p class="text-sm font-semibold text-blue-700">MS, FMAS - General Surgery</p><p class="mt-2 text-sm text-slate-600">Experience: 18+ years</p><p class="text-sm text-slate-600">Specialization: Laparoscopy, hernia, abdominal surgery</p><button class="mt-4 w-full rounded-full bg-blue-600 px-4 py-3 text-sm font-semibold text-white btn book-btn" data-doctor="Dr. Vivek Sharma">Book Appointment</button></article>
+      <article class="doctor-card soft-card rounded-[1.75rem] p-5" data-specialty="orthopedics"><img data-ai="generate" data-slot="doc-3" data-prompt="Professional Indian orthopedic doctor portrait in a premium hospital environment, confident posture, realistic photography, no text" data-ar="1:1" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/doc-3-2035b824fce942638905b661a0add68c.png" alt="Dr. Ritu Kapoor" class="h-56 w-full rounded-3xl object-cover"><h3 class="mt-4 text-xl font-bold">Dr. Ritu Kapoor</h3><p class="text-sm font-semibold text-blue-700">MBBS, D.Ortho</p><p class="mt-2 text-sm text-slate-600">Experience: 12+ years</p><p class="text-sm text-slate-600">Specialization: Joint pain, fractures, sports injuries</p><button class="mt-4 w-full rounded-full bg-blue-600 px-4 py-3 text-sm font-semibold text-white btn book-btn" data-doctor="Dr. Ritu Kapoor">Book Appointment</button></article>
+    </div>
+  </section>
+
+  <section id="appointment" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal grid gap-8 lg:grid-cols-[.95fr_1.05fr]">
+      <div class="soft-card rounded-[2rem] p-8 lg:p-10">
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-blue-600">Book Appointment</p>
+        <h2 class="mt-2 font-display text-3xl font-bold">Simple booking with immediate confirmation</h2>
+        <p class="mt-4 text-slate-600">Share your details and we’ll help connect you to the right department. For urgent care, please call the emergency number immediately.</p>
+        <div class="mt-8 rounded-3xl bg-slate-50 p-5 text-sm text-slate-600">
+          <div class="font-semibold text-slate-900">Appointment notes</div>
+          <ul class="mt-3 space-y-2 list-disc pl-5">
+            <li>Appointments are subject to doctor availability.</li>
+            <li>Emergency patients are prioritized.</li>
+            <li>Confirmation appears instantly after valid submission.</li>
+          </ul>
+        </div>
+      </div>
+      <form id="appointmentForm" class="soft-card rounded-[2rem] p-8 lg:p-10">
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div><label class="mb-2 block text-sm font-medium">Name</label><input name="name" required class="w-full rounded-2xl border border-slate-200 px-4 py-3" placeholder="Your full name"></div>
+          <div><label class="mb-2 block text-sm font-medium">Phone</label><input name="phone" required inputmode="numeric" pattern="[0-9]{10}" class="w-full rounded-2xl border border-slate-200 px-4 py-3" placeholder="10-digit phone number"></div>
+          <div><label class="mb-2 block text-sm font-medium">Department</label><select name="department" required class="w-full rounded-2xl border border-slate-200 px-4 py-3"><option value="">Select department</option><option>General Medicine</option><option>General Surgery</option><option>Orthopedics</option><option>Gynecology</option><option>Pediatrics</option><option>ENT</option><option>Physiotherapy</option><option>Emergency</option><option>Diagnostics</option><option>Health Checkups</option><option>ICU</option><option>Laboratory</option></select></div>
+          <div><label class="mb-2 block text-sm font-medium">Preferred Date</label><input name="date" required type="date" class="w-full rounded-2xl border border-slate-200 px-4 py-3"></div>
+          <div><label class="mb-2 block text-sm font-medium">Preferred Time</label><input name="time" required type="time" class="w-full rounded-2xl border border-slate-200 px-4 py-3"></div>
+          <div><label class="mb-2 block text-sm font-medium">Message</label><input name="message" required class="w-full rounded-2xl border border-slate-200 px-4 py-3" placeholder="Brief reason for visit"></div>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <button type="submit" class="rounded-full bg-blue-600 px-6 py-3.5 text-sm font-semibold text-white btn">Confirm Appointment</button>
+          <button type="button" id="prefillEmergency" class="rounded-full border border-rose-200 bg-rose-50 px-6 py-3.5 text-sm font-semibold text-rose-700 btn">Emergency Case</button>
+        </div>
+        <p class="mt-4 text-xs text-slate-500">By submitting, you agree to be contacted by our care team for appointment coordination.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal flex items-end justify-between gap-4">
+      <div><p class="text-sm font-semibold uppercase tracking-[.24em] text-teal-600">Testimonials</p><h2 class="mt-2 font-display text-3xl font-bold">Real patient experiences</h2></div>
+      <div class="flex gap-2"><button id="tPrev" class="rounded-full border border-slate-200 bg-white p-3"><i data-lucide="chevron-left" class="h-4 w-4"></i></button><button id="tNext" class="rounded-full border border-slate-200 bg-white p-3"><i data-lucide="chevron-right" class="h-4 w-4"></i></button></div>
+    </div>
+    <div class="reveal mt-6 overflow-hidden rounded-[2rem] bg-white shadow-[0_20px_60px_rgba(2,6,23,.08)]">
+      <div id="testimonialTrack" class="flex transition-transform duration-500 ease-out">
+        <div class="min-w-full p-8 lg:p-10"><p class="text-lg leading-8 text-slate-700">“The emergency team responded quickly when my father needed urgent care. The doctors explained everything clearly, and the support staff was respectful throughout.”</p><div class="mt-5 font-semibold">Ritika S.</div><div class="text-sm text-slate-500">Google Review</div></div>
+        <div class="min-w-full p-8 lg:p-10"><p class="text-lg leading-8 text-slate-700">“We visited for pediatrics and diagnostics. The process was smooth, the environment was exceptionally clean, and the treatment was reassuring.”</p><div class="mt-5 font-semibold">Aman K.</div><div class="text-sm text-slate-500">Google Review</div></div>
+        <div class="min-w-full p-8 lg:p-10"><p class="text-lg leading-8 text-slate-700">“A premium hospital experience with warm communication and excellent specialist support. The appointment and follow-up were both very organized.”</p><div class="mt-5 font-semibold">Neha J.</div><div class="text-sm text-slate-500">Google Review</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal mb-8 flex items-end justify-between gap-4">
+      <div><p class="text-sm font-semibold uppercase tracking-[.24em] text-blue-600">Health Tips</p><h2 class="mt-2 font-display text-3xl font-bold">Practical guidance for healthier living</h2></div>
+    </div>
+    <div class="reveal grid gap-5 lg:grid-cols-3">
+      <article class="soft-card overflow-hidden rounded-[1.75rem]"><img data-ai="generate" data-slot="blog-1" data-prompt="Bright healthy lifestyle scene in a premium Indian hospital educational setting, doctor explaining nutrition and exercise, realistic photography, no text" data-ar="16:9" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/blog-1-2520439d9ca441acb04187fe1fd0bc8a.png" alt="Health tip article" class="h-52 w-full object-cover"><div class="p-6"><h3 class="text-xl font-bold">Preventive health checkups matter</h3><p class="mt-2 text-sm leading-6 text-slate-600">Annual screening helps detect diabetes, blood pressure issues, and nutritional gaps before they become serious.</p></div></article>
+      <article class="soft-card overflow-hidden rounded-[1.75rem]"><img data-ai="generate" data-slot="blog-2" data-prompt="Doctor counseling family about child hydration and hygiene in a premium modern clinic, realistic photography, no text" data-ar="16:9" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/blog-2-96af78621aaa400c8ab56df450c7621a.png" alt="Health tip article" class="h-52 w-full object-cover"><div class="p-6"><h3 class="text-xl font-bold">Hydration and rest support recovery</h3><p class="mt-2 text-sm leading-6 text-slate-600">Recovery from fever, infections, and seasonal illness improves when families prioritize fluids and adequate sleep.</p></div></article>
+      <article class="soft-card overflow-hidden rounded-[1.75rem]"><img data-ai="generate" data-slot="blog-3" data-prompt="Physiotherapist guiding a patient through gentle rehabilitation exercises in a luxurious Indian hospital room, realistic photography, no text" data-ar="16:9" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/blog-3-be714a931b3243f59175bcd096a20cce.png" alt="Health tip article" class="h-52 w-full object-cover"><div class="p-6"><h3 class="text-xl font-bold">Movement is medicine</h3><p class="mt-2 text-sm leading-6 text-slate-600">Safe, guided exercise can improve joint health, posture, and long-term physical confidence.</p></div></article>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal grid gap-8 lg:grid-cols-[1fr_.9fr]">
+      <div class="soft-card rounded-[2rem] p-8 lg:p-10">
+        <div class="flex items-end justify-between gap-4">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[.24em] text-teal-600">BMI Calculator</p>
+            <h2 class="mt-2 font-display text-3xl font-bold">Quick wellness check</h2>
+          </div>
+          <div id="bmiResult" class="rounded-2xl bg-slate-900 px-4 py-3 text-sm font-semibold text-white">Enter values</div>
+        </div>
+        <div class="mt-6 grid gap-4 sm:grid-cols-2">
+          <div><label class="mb-2 block text-sm font-medium">Height (cm)</label><input id="bmiHeight" type="number" min="50" max="250" class="w-full rounded-2xl border border-slate-200 px-4 py-3" placeholder="e.g. 170"></div>
+          <div><label class="mb-2 block text-sm font-medium">Weight (kg)</label><input id="bmiWeight" type="number" min="10" max="300" class="w-full rounded-2xl border border-slate-200 px-4 py-3" placeholder="e.g. 68"></div>
+        </div>
+        <button id="bmiBtn" class="mt-5 rounded-full bg-teal-600 px-6 py-3.5 text-sm font-semibold text-white btn">Calculate BMI</button>
+      </div>
+      <div class="soft-card rounded-[2rem] p-8 lg:p-10">
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-blue-600">Gallery</p>
+        <h2 class="mt-2 font-display text-3xl font-bold">A look into our care environment</h2>
+        <div class="mt-6 grid gap-4 sm:grid-cols-2">
+          <img data-ai="generate" data-slot="gal-1" data-prompt="Luxurious hospital waiting lounge in India with premium seating, natural light, clean modern design, realistic photography, no text" data-ar="4:3" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/gal-1-0611f07d968e46ceaceb25b7bebd31bb.png" alt="Hospital gallery image" class="h-56 w-full rounded-3xl object-cover">
+          <img data-ai="generate" data-slot="gal-2" data-prompt="Advanced operation theatre in a premium Indian hospital with clean clinical lighting, modern equipment, realistic photography, no text" data-ar="4:3" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/gal-2-ec38c8ac3bbc4039955a202515e7e919.png" alt="Hospital gallery image" class="h-56 w-full rounded-3xl object-cover">
+          <img data-ai="generate" data-slot="gal-3" data-prompt="Modern diagnostic laboratory with organized equipment and premium hospital cleanliness, realistic photography, no text" data-ar="4:3" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/gal-3-69330a9b002d4847810c66ea5e817421.png" alt="Hospital gallery image" class="h-56 w-full rounded-3xl object-cover">
+          <img data-ai="generate" data-slot="gal-4" data-prompt="Comfortable patient room in a premium Indian hospital with calm warm lighting and elegant interior, realistic photography, no text" data-ar="4:3" src="https://cdn.landing-page.io/ai-landingpage/html-generate/05419f9b-6dce-4812-9d37-009ffa59f178/images/gal-4-c9a6967e56114936ad95cbc34b04e3b4.png" alt="Hospital gallery image" class="h-56 w-full rounded-3xl object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal mb-8 flex items-end justify-between gap-4">
+      <div><p class="text-sm font-semibold uppercase tracking-[.24em] text-teal-600">FAQ</p><h2 class="mt-2 font-display text-3xl font-bold">Common patient questions</h2></div>
+    </div>
+    <div class="reveal space-y-4" id="faqAccordion">
+      <details class="soft-card rounded-3xl p-5"><summary class="cursor-pointer list-none font-semibold">How do I book an appointment?</summary><p class="mt-3 text-sm leading-7 text-slate-600">Use the appointment form, call our hospital number, or WhatsApp us. Our team confirms available slots based on your selected department and time.</p></details>
+      <details class="soft-card rounded-3xl p-5"><summary class="cursor-pointer list-none font-semibold">Is emergency care available 24×7?</summary><p class="mt-3 text-sm leading-7 text-slate-600">Yes. Our emergency services operate round the clock for urgent and critical cases.</p></details>
+      <details class="soft-card rounded-3xl p-5"><summary class="cursor-pointer list-none font-semibold">Can I get diagnostic reports quickly?</summary><p class="mt-3 text-sm leading-7 text-slate-600">Yes. Diagnostics and laboratory services are coordinated to reduce waiting time and support faster clinical decisions.</p></details>
+      <details class="soft-card rounded-3xl p-5"><summary class="cursor-pointer list-none font-semibold">Do you have ambulance support?</summary><p class="mt-3 text-sm leading-7 text-slate-600">Yes, ambulance support is available for emergency transport and hospital transfer assistance.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal grid gap-8 lg:grid-cols-[1fr_1.1fr]">
+      <div class="soft-card rounded-[2rem] p-8 lg:p-10">
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-blue-600">Contact</p>
+        <h2 class="mt-2 font-display text-3xl font-bold">Visit or connect with our team</h2>
+        <div class="mt-6 space-y-4 text-slate-700">
+          <div class="flex gap-3"><i data-lucide="map-pin" class="mt-1 h-5 w-5 text-rose-600"></i><div><div class="font-semibold">Address</div><div class="text-sm text-slate-600">299/2 Delhi Road, Anamika Enclave, Sector 14, Gurugram, Haryana 122007</div></div></div>
+          <div class="flex gap-3"><i data-lucide="phone" class="mt-1 h-5 w-5 text-teal-600"></i><div><div class="font-semibold">Phone</div><div class="text-sm text-slate-600">09818182464</div></div></div>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="tel:09818182464" class="rounded-full bg-blue-600 px-5 py-3 text-sm font-semibold text-white btn">Call</a>
+            <a href="https://wa.me/919818182464" target="_blank" rel="noopener" class="rounded-full bg-teal-600 px-5 py-3 text-sm font-semibold text-white btn">WhatsApp</a>
+            <a href="https://www.google.com/maps/search/299%2F2+Delhi+Road,+Anamika+Enclave,+Sector+14,+Gurugram,+Haryana+122007" target="_blank" rel="noopener" class="rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 btn">Directions</a>
+          </div>
+        </div>
+      </div>
+      <div class="soft-card overflow-hidden rounded-[2rem]">
+        <div class="h-[420px] w-full bg-slate-100">
+          <iframe title="Google Maps placeholder" class="h-full w-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=299%2F2%20Delhi%20Road%2C%20Anamika%20Enclave%2C%20Sector%2014%2C%20Gurugram%2C%20Haryana%20122007&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="reveal grid gap-8 lg:grid-cols-3">
+      <div class="soft-card rounded-[2rem] p-8">
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-teal-600">Newsletter</p>
+        <h2 class="mt-2 font-display text-2xl font-bold">Get health updates</h2>
+        <form id="newsletterForm" class="mt-5 flex gap-3">
+          <input name="email" type="email" required placeholder="Email address" class="min-w-0 flex-1 rounded-2xl border border-slate-200 px-4 py-3">
+          <button class="rounded-2xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="soft-card rounded-[2rem] p-8">
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-blue-600">Emergency Contact</p>
+        <h2 class="mt-2 font-display text-2xl font-bold">Always ready when you need us</h2>
+        <p class="mt-4 text-slate-600">For critical situations, call immediately. Our emergency desk will guide you fast.</p>
+        <a href="tel:108" class="mt-5 inline-flex rounded-full bg-rose-600 px-5 py-3 text-sm font-semibold text-white btn">Call Emergency</a>
+      </div>
+      <div class="soft-card rounded-[2rem] p-8">
+        <p class="text-sm font-semibold uppercase tracking-[.24em] text-slate-600">Opening Hours</p>
+        <h2 class="mt-2 font-display text-2xl font-bold">Care availability</h2>
+        <div class="mt-4 space-y-2 text-sm text-slate-600"><div class="flex justify-between"><span>OPD</span><span>9:00 AM - 7:00 PM</span></div><div class="flex justify-between"><span>Emergency</span><span>24×7</span></div><div class="flex justify-between"><span>Diagnostics</span><span>7:00 AM - 9:00 PM</span></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-slate-200 bg-slate-950 text-slate-200">
+  <div class="mx-auto grid max-w-7xl gap-8 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
+    <div>
+      <div class="flex items-center gap-3">
+        <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-500 to-teal-500 text-white"><i data-lucide="cross" class="h-6 w-6"></i></div>
+        <div><div class="font-display text-lg font-bold">SARASWATI HOSPITAL</div><div class="text-xs text-slate-400">Caring for Life, Committed to Excellence.</div></div>
+      </div>
+      <p class="mt-4 text-sm leading-7 text-slate-400">Premium, patient-first hospital care in Gurugram with trusted specialists, advanced technology, and compassionate service.</p>
+    </div>
+    <div><h3 class="font-semibold text-white">Quick Links</h3><ul class="mt-4 space-y-2 text-sm text-slate-400"><li><a href="#about">About</a></li><li><a href="#departments">Departments</a></li><li><a href="#doctors">Doctors</a></li><li><a href="#appointment">Appointment</a></li></ul></div>
+    <div><h3 class="font-semibold text-white">Departments</h3><ul class="mt-4 space-y-2 text-sm text-slate-400"><li>Medicine</li><li>Surgery</li><li>Orthopedics</li><li>Gynecology</li><li>Pediatrics</li></ul></div>
+    <div><h3 class="font-semibold text-white">Emergency Contact</h3><p class="mt-4 text-sm text-slate-400">09818182464</p><div class="mt-4 text-sm text-slate-400"><div class="font-semibold text-white">Opening Hours</div><div>OPD: 9 AM - 7 PM</div><div>Emergency: 24×7</div></div><div class="mt-5 flex gap-3 text-slate-400"><a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a><a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a></div></div>
+  </div>
+  <div class="border-t border-white/10 py-5 text-center text-sm text-slate-500">© 2026 SARASWATI HOSPITAL. All rights reserved.</div>
+</footer>
+
+<button id="topBtn" class="fixed bottom-6 right-6 z-40 hidden rounded-full bg-slate-900 p-4 text-white shadow-2xl"><i data-lucide="arrow-up" class="h-5 w-5"></i></button>
+<a href="https://wa.me/919818182464" target="_blank" rel="noopener" class="fixed bottom-6 left-6 z-40 rounded-full bg-teal-500 p-4 text-white shadow-2xl pulse" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+<a href="tel:108" class="fixed bottom-20 left-6 z-40 rounded-full bg-rose-600 p-4 text-white shadow-2xl" aria-label="Emergency Call"><i data-lucide="phone-call"></i></a>
+
+<div id="successModal" class="fixed inset-0 z-[90] hidden items-center justify-center bg-slate-950/60 p-4">
+  <div class="w-full max-w-md rounded-[2rem] bg-white p-8 text-center shadow-2xl">
+    <div class="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-teal-100 text-teal-700"><i data-lucide="check-circle-2" class="h-8 w-8"></i></div>
+    <h3 class="font-display text-2xl font-bold">Appointment Confirmed</h3>
+    <p id="modalText" class="mt-3 text-slate-600">Your request has been received. Our team will contact you shortly.</p>
+    <button id="closeModal" class="mt-6 rounded-full bg-blue-600 px-6 py-3 text-sm font-semibold text-white btn">Done</button>
+  </div>
+</div>
+
+<div id="chatWidget" class="fixed bottom-6 right-6 z-[80] hidden w-[92vw] max-w-sm overflow-hidden rounded-[1.5rem] bg-white shadow-[0_28px_80px_rgba(2,6,23,.2)] border border-slate-200 sm:right-24">
+  <div class="flex items-center justify-between bg-slate-950 px-4 py-3 text-white">
+    <div class="flex items-center gap-3"><div class="rounded-full bg-teal-500 p-2"><i data-lucide="sparkles" class="h-4 w-4"></i></div><div><div class="font-semibold">AI Health Assistant</div><div class="text-xs text-slate-300">Basic hospital guidance only</div></div></div>
+    <button id="chatClose" class="rounded-full p-2 hover:bg-white/10"><i data-lucide="x"></i></button>
+  </div>
+  <div id="chatMessages" class="h-72 space-y-3 overflow-y-auto p-4 text-sm scrollbar-hide"></div>
+  <div class="border-t border-slate-200 p-3">
+    <div class="flex gap-2">
+      <input id="chatInput" placeholder="Ask about departments, booking, emergency..." class="min-w-0 flex-1 rounded-2xl border border-slate-200 px-4 py-3 text-sm">
+      <button id="chatSend" class="rounded-2xl bg-blue-600 px-4 py-3 text-white"><i data-lucide="send" class="h-4 w-4"></i></button>
+    </div>
+  </div>
+</div>
+<button id="chatOpen" class="fixed bottom-6 right-6 z-[79] rounded-full bg-slate-950 px-4 py-3 text-sm font-semibold text-white shadow-2xl sm:right-24">AI Assistant</button>
+
+<script>
+lucide.createIcons();
+const projectId="05419f9b-6dce-4812-9d37-009ffa59f178";
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+window.addEventListener('load',()=>{$('#loader').style.display='none';});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');if(e.target.classList.contains('counter'))animateCounter(e.target);io.unobserve(e.target);}}),{threshold:.15});
+$$('.reveal,.counter').forEach(el=>io.observe(el));
+function animateCounter(el){const t=+el.dataset.target,d=1200,s=performance.now();function f(n){const p=Math.min((n-s)/d,1);el.textContent=Math.floor(p*t);}requestAnimationFrame(function a(n){f(n);if(n-s<d)requestAnimationFrame(a);else el.textContent=t;});}
+const darkToggles=[$('#darkToggle'),$('#darkToggleMobile')];
+darkToggles.forEach(btn=>btn&&btn.addEventListener('click',()=>{document.documentElement.classList.toggle('dark');document.body.classList.toggle('bg-slate-950');document.body.classList.toggle('text-slate-100');}));
+$('#menuBtn').onclick=()=>$('#mobileNav').classList.toggle('hidden');
+const topBtn=$('#topBtn');window.addEventListener('scroll',()=>topBtn.classList.toggle('hidden',window.scrollY<700));topBtn.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+const doctorCards=[...$$('.doctor-card')];
+function filterDoctors(){const q=($('#doctorSearch').value+$('#siteSearch').value+$('#siteSearchMobile').value).toLowerCase().trim(),f=$('#doctorFilter').value;doctorCards.forEach(c=>{const m=[c.innerText].join(' ').toLowerCase().includes(q)&& (f==='all'||c.dataset.specialty===f);c.style.display=m?'':'none';});}
+['input','change'].forEach(evt=>{$('#doctorSearch').addEventListener(evt,filterDoctors);$('#doctorFilter').addEventListener(evt,filterDoctors);$('#siteSearch').addEventListener(evt,filterDoctors);$('#siteSearchMobile').addEventListener(evt,filterDoctors);});
+$$('.book-btn').forEach(b=>b.onclick=()=>{$('#appointment').scrollIntoView({behavior:'smooth'});$('#appointmentForm').message.value=`Appointment requested with ${b.dataset.doctor}`;});
+$('#prefillEmergency').onclick=()=>{$('#appointment').scrollIntoView({behavior:'smooth'});$('#appointmentForm').department.value='Emergency';$('#appointmentForm').message.value='Emergency case - need urgent assistance';};
+function showModal(text){$('#modalText').textContent=text;$('#successModal').classList.remove('hidden');$('#successModal').classList.add('flex');}
+$('#closeModal').onclick=()=>$('#successModal').classList.add('hidden');
+$('#appointmentForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),o=Object.fromEntries(f.entries());if(!o.name||!o.phone||!/^\d{10}$/.test(o.phone)||!o.department||!o.date||!o.time||!o.message){alert('Please complete all fields with valid details.');return;}showModal(`Thank you, ${o.name}. Your appointment request for ${o.department} on ${o.date} at ${o.time} has been received.`);captureForm(o);e.target.reset();});
+$('#newsletterForm').addEventListener('submit',e=>{e.preventDefault();const email=new FormData(e.target).get('email');if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){alert('Please enter a valid email address.');return;}showModal('Newsletter subscribed successfully.');captureForm({email});e.target.reset();});
+function captureForm(fields){fetch(`https://api.landing-page.io/api/mail-setting/form-events/${projectId}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({project_id:projectId,fields})}).catch(()=>{});}
+let ti=0;const track=$('#testimonialTrack');function slide(i){ti=(i+3)%3;track.style.transform=`translateX(-${ti*100}%)`;}$('#tNext').onclick=()=>slide(ti+1);$('#tPrev').onclick=()=>slide(ti-1);setInterval(()=>slide(ti+1),7000);
+$('#bmiBtn').onclick=()=>{const h=+$('#bmiHeight').value,w=+$('#bmiWeight').value;if(!h||!w){$('#bmiResult').textContent='Enter values';return;}const bmi=(w/((h/100)**2)).toFixed(1);$('#bmiResult').textContent=`BMI ${bmi}`;};
+const faq=$$('#faqAccordion details');faq.forEach(d=>d.addEventListener('toggle',()=>faq.forEach(o=>o!==d&&o.removeAttribute('open'))));
+const chatOpen=$('#chatOpen'),chatWidget=$('#chatWidget'),chatClose=$('#chatClose');function addMsg(text,bot=true){const div=document.createElement('div');div.className=`flex ${bot?'justify-start':'justify-end'}`;div.innerHTML=`<div class="${bot?'bg-slate-100 text-slate-700':'bg-blue-600 text-white'} max-w-[85%] rounded-2xl px-4 py-3 leading-6">${text}</div>`;$('#chatMessages').appendChild(div);$('#chatMessages').scrollTop=$('#chatMessages').scrollHeight;}
+function botReply(q){q=q.toLowerCase();if(q.includes('emergency'))return 'For emergencies, call 108 or 09818182464 immediately. Our emergency team is available 24×7.';if(q.includes('appointment')||q.includes('book'))return 'You can book an appointment from the form above, call the hospital, or use WhatsApp. Please share your name, phone, department, date, and time.';if(q.includes('department')||q.includes('special'))return 'We offer General Medicine, Surgery, Orthopedics, Gynecology, Pediatrics, ENT, Physiotherapy, Emergency, Diagnostics, ICU, Laboratory, and Health Checkups.';if(q.includes('address')||q.includes('where'))return 'We are located at 299/2 Delhi Road, Anamika Enclave, Sector 14, Gurugram, Haryana 122007.';if(q.includes('phone')||q.includes('call'))return 'You can reach us at 09818182464. For urgent issues, please call immediately.';return 'I can help with appointments, departments, emergency contact, address, and hospital services. What would you like to know?';}
+function sendChat(){const v=$('#chatInput').value.trim();if(!v)return;addMsg(v,false);$('#chatInput').value='';setTimeout(()=>addMsg(botReply(v),true),350);}
+chatOpen.onclick=()=>{chatWidget.classList.remove('hidden');chatOpen.classList.add('hidden');if(!$('#chatMessages').children.length){addMsg('Hello, I am the AI Health Assistant for SARASWATI HOSPITAL. Ask me about departments, booking, or emergency contact.');}};
+chatClose.onclick=()=>{chatWidget.classList.add('hidden');chatOpen.classList.remove('hidden');};
+$('#chatSend').onclick=sendChat;$('#chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendChat();});
+setTimeout(()=>chatOpen.classList.add('animate-pulse'),1800);
+</script>
+<script>
+window.__AILP_FORM_CAPTURE__ = {
+  endpointBase: "https://api.landing-page.io/api/mail-setting/form-events",
+  projectId: "05419f9b-6dce-4812-9d37-009ffa59f178",
+  conversationId: "conv_358fe4da5116452c8c49f1ffac48dcf8",
+  captureVersion: "2026-05-21-normalized-dedupe-v8"
+};
+</script>
+<script>
+(function () {
+  if (window.__AILP_FORM_CAPTURE_BOUND__) return;
+  window.__AILP_FORM_CAPTURE_BOUND__ = true;
+  var config = window.__AILP_FORM_CAPTURE__ || {};
+  var projectId = config.projectId || "";
+  var endpointBase = config.endpointBase || "https://api.landing-page.io/api/mail-setting/form-events";
+  var endpoint = endpointBase.replace(/\/$/, "") + "/" + encodeURIComponent(projectId || "unknown-project");
+  var lastReportedForm = null;
+  var lastReportedAt = 0;
+  var lastSubmitKey = "";
+  var formEventsDedupe = window.__AILP_FORM_EVENTS_DEDUPE__ || {};
+  window.__AILP_FORM_EVENTS_DEDUPE__ = formEventsDedupe;
+
+  function isFormEventsUrl(url) {
+    return String(url || "").indexOf("/api/mail-setting/form-events/") !== -1;
+  }
+
+  function requestBodyFromFetchArgs(args) {
+    if (args.length > 1 && args[1] && Object.prototype.hasOwnProperty.call(args[1], "body")) {
+      return args[1].body || "";
+    }
+    var input = args[0];
+    return input && input.body ? input.body : "";
+  }
+
+  function stableStringify(value) {
+    if (value === null || typeof value !== "object") return JSON.stringify(value);
+    if (Array.isArray(value)) {
+      return "[" + value.map(stableStringify).join(",") + "]";
+    }
+    return "{" + Object.keys(value).sort().map(function (key) {
+      return JSON.stringify(key) + ":" + stableStringify(value[key]);
+    }).join(",") + "}";
+  }
+
+  function normalizedFormEventsRequestKey(url, body) {
+    var raw = String(body || "");
+    try {
+      var parsed = JSON.parse(raw);
+      return [
+        String(url || ""),
+        String(parsed.project_id || projectId || ""),
+        stableStringify(parsed.fields || {})
+      ].join("|");
+    } catch (err) {
+      return String(url || "") + "|" + raw;
+    }
+  }
+
+  function isDuplicateFormEventsRequest(key) {
+    var now = Date.now();
+    var previous = formEventsDedupe[key] || 0;
+    formEventsDedupe[key] = now;
+    return previous && now - previous < 3000;
+  }
+
+  if (typeof fetch === "function" && !window.__AILP_FORM_EVENTS_FETCH_PATCHED__) {
+    window.__AILP_FORM_EVENTS_FETCH_PATCHED__ = true;
+    var nativeFetch = fetch.bind(window);
+    window.fetch = function () {
+      var args = Array.prototype.slice.call(arguments);
+      var input = args[0];
+      var url = typeof input === "string" ? input : (input && input.url) || "";
+      if (isFormEventsUrl(url)) {
+        var body = requestBodyFromFetchArgs(args);
+        var key = normalizedFormEventsRequestKey(url, body);
+        if (isDuplicateFormEventsRequest(key)) {
+          var responseBody = JSON.stringify({
+            code: 200,
+            message: "duplicate form event skipped",
+            data: { deduped: true }
+          });
+          if (typeof Response === "function") {
+            return Promise.resolve(new Response(responseBody, {
+              status: 200,
+              headers: { "Content-Type": "application/json" }
+            }));
+          }
+          return Promise.resolve({
+            ok: true,
+            status: 200,
+            text: function () { return Promise.resolve(responseBody); },
+            json: function () { return Promise.resolve(JSON.parse(responseBody)); }
+          });
+        }
+      }
+      return nativeFetch.apply(window, args);
+    };
+  }
+
+  function fieldForKey(form, key) {
+    if (!form || !form.elements) return null;
+    var field = form.elements[key];
+    if (!field) return null;
+    if (field.length && !field.type) return field[0] || null;
+    return field;
+  }
+
+  function put(data, key, value) {
+    if (Object.prototype.hasOwnProperty.call(data, key)) {
+      if (!Array.isArray(data[key])) data[key] = [data[key]];
+      data[key].push(value);
+    } else {
+      data[key] = value;
+    }
+  }
+
+  function collectFields(form) {
+    var data = {};
+    if (!form) return data;
+    var fd = new FormData(form);
+    fd.forEach(function (value, key) {
+      var field = fieldForKey(form, key);
+      var type = field ? String(field.type || "").toLowerCase() : "";
+      var lowerKey = String(key || "").toLowerCase();
+      if (type === "password" || lowerKey.indexOf("captcha") !== -1) {
+        put(data, key, "[redacted]");
+        return;
+      }
+      if (value instanceof File) {
+        put(data, key, value.name ? "[file:" + value.name + "]" : "");
+        return;
+      }
+      put(data, key, value);
+    });
+    return data;
+  }
+
+  function collectButtonContext(button) {
+    var data = {};
+    if (!button) return data;
+    var text = String(button.innerText || button.value || button.getAttribute("aria-label") || button.getAttribute("title") || "").trim();
+    if (text) data.button_text = text;
+    var href = button.getAttribute && button.getAttribute("href");
+    if (href) data.button_href = href;
+    var target = button.getAttribute && (button.getAttribute("data-target") || button.getAttribute("aria-controls"));
+    if (target) data.button_target = target;
+    return data;
+  }
+
+  function emitResult(status, detail) {
+    try {
+      window.dispatchEvent(new CustomEvent("ailp:form-capture", {
+        detail: Object.assign({ status: status }, detail || {})
+      }));
+    } catch (err) {}
+  }
+
+  function sendWithBeacon(body) {
+    if (!navigator.sendBeacon) return false;
+    return navigator.sendBeacon(endpoint, new Blob([body], { type: "application/json" }));
+  }
+
+  function send(payload) {
+    var body = JSON.stringify(payload);
+    if (typeof fetch !== "function") {
+      var queued = sendWithBeacon(body);
+      emitResult(queued ? "queued" : "failed", { payload: payload });
+      return;
+    }
+    fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: body
+    }).then(function (response) {
+      return response.text().then(function (text) {
+        var data = null;
+        if (text) {
+          try { data = JSON.parse(text); } catch (err) { data = text; }
+        }
+        emitResult(response.ok ? "success" : "error", {
+          ok: response.ok,
+          statusCode: response.status,
+          response: data,
+          payload: payload
+        });
+      });
+    }).catch(function (error) {
+      var queued = sendWithBeacon(body);
+      emitResult(queued ? "queued" : "failed", {
+        error: error ? String(error.message || error) : "",
+        payload: payload
+      });
+    });
+  }
+
+  function payloadKey(form, payload) {
+    var fields = payload && payload.fields ? payload.fields : {};
+    return [
+      payload.project_id || "",
+      form ? form.id || "" : "",
+      stableStringify(fields)
+    ].join("|");
+  }
+
+  function hasRealFormAction(form) {
+    if (!form) return false;
+    var raw = String(form.getAttribute("action") || "").trim();
+    if (!raw || raw === "#") return false;
+    try {
+      var actionUrl = new URL(raw, location.href);
+      return actionUrl.href !== location.href && actionUrl.hash !== "#";
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function report(form, eventType, button) {
+    if (!form && !button) return;
+    var payload = {
+      project_id: config.projectId || "",
+      conversation_id: config.conversationId || "",
+      event_type: eventType || "form_submit",
+      page_url: location.href,
+      form_id: form ? form.id || "" : "",
+      form_name: form ? form.getAttribute("name") || "" : "",
+      button_text: button ? String(button.innerText || button.value || "").trim() : "",
+      fields: form ? collectFields(form) : collectButtonContext(button)
+    };
+    var key = payloadKey(form, payload);
+    if (key === lastSubmitKey && Date.now() - lastReportedAt < 3000) return;
+    lastSubmitKey = key;
+    lastReportedForm = form;
+    lastReportedAt = Date.now();
+    send(payload);
+  }
+
+  document.addEventListener("submit", function (e) {
+    if (!hasRealFormAction(e.target)) e.preventDefault();
+    if (e.target === lastReportedForm && Date.now() - lastReportedAt < 1500) return;
+    report(e.target, "form_submit", null);
+  }, true);
+
+  document.addEventListener("click", function (e) {
+    var target = e.target;
+    var button = target && target.closest ? target.closest('button, input[type="submit"], input[type="button"], [role="button"]') : null;
+    if (!button) return;
+    var form = button.form || (button.closest ? button.closest("form") : null);
+    if (form && !hasRealFormAction(form)) e.preventDefault();
+    report(form, "form_button_click", button);
+  }, true);
+})();
+</script>
+</body>
+</html>
